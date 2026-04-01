@@ -1,0 +1,33 @@
+2026-04-01 20:12:11,944 | INFO | SPY | Cache miss: cache\SPY_monthly.parquet not found
+2026-04-01 20:12:12,647 | INFO | Connected to IBKR via ib_async at 127.0.0.1:7496 with clientId=123
+2026-04-01 20:12:13,423 | INFO | SMH | IBKR download attempt 1/5 for SMH monthly bars, duration=26 Y
+2026-04-01 20:12:14,578 | INFO | SMH | IBKR download succeeded on attempt 1 with 173 monthly bars
+2026-04-01 20:12:14,753 | INFO | SMH | Saved monthly cache to cache\SMH_monthly.parquet
+2026-04-01 20:12:15,538 | INFO | QQQ | IBKR download attempt 1/5 for QQQ monthly bars, duration=26 Y
+2026-04-01 20:12:16,234 | INFO | QQQ | IBKR download succeeded on attempt 1 with 313 monthly bars
+2026-04-01 20:12:16,244 | INFO | QQQ | Saved monthly cache to cache\QQQ_monthly.parquet
+2026-04-01 20:12:16,799 | INFO | SPY | IBKR download attempt 1/5 for SPY monthly bars, duration=26 Y
+2026-04-01 20:12:17,664 | INFO | SPY | IBKR download succeeded on attempt 1 with 313 monthly bars
+2026-04-01 20:12:17,666 | INFO | SPY | Saved monthly cache to cache\SPY_monthly.parquet
+2026-04-01 20:12:17,679 | WARNING | SMH | full_history | insufficient data, skipping period
+2026-04-01 20:12:17,752 | INFO | SMH | modern_smh | block=3 | simulation completed
+2026-04-01 20:12:17,821 | INFO | SMH | modern_smh | block=6 | simulation completed
+2026-04-01 20:12:17,890 | INFO | SMH | recent_regime | block=2 | simulation completed
+2026-04-01 20:12:17,964 | INFO | SMH | recent_regime | block=3 | simulation completed
+2026-04-01 20:12:18,036 | INFO | QQQ | full_history | block=3 | simulation completed
+2026-04-01 20:12:18,105 | INFO | QQQ | full_history | block=6 | simulation completed
+2026-04-01 20:12:18,182 | INFO | QQQ | full_history | block=12 | simulation completed
+2026-04-01 20:12:18,264 | INFO | QQQ | modern_smh | block=3 | simulation completed
+2026-04-01 20:12:18,335 | INFO | QQQ | modern_smh | block=6 | simulation completed
+2026-04-01 20:12:18,409 | INFO | QQQ | recent_regime | block=2 | simulation completed
+2026-04-01 20:12:18,480 | INFO | QQQ | recent_regime | block=3 | simulation completed
+2026-04-01 20:12:18,548 | INFO | SPY | full_history | block=3 | simulation completed
+2026-04-01 20:12:18,625 | INFO | SPY | full_history | block=6 | simulation completed
+2026-04-01 20:12:18,698 | INFO | SPY | full_history | block=12 | simulation completed
+2026-04-01 20:12:18,768 | INFO | SPY | modern_smh | block=3 | simulation completed
+2026-04-01 20:12:18,845 | INFO | SPY | modern_smh | block=6 | simulation completed
+2026-04-01 20:12:18,914 | INFO | SPY | recent_regime | block=2 | simulation completed
+2026-04-01 20:12:18,983 | INFO | SPY | recent_regime | block=3 | simulation completed
+2026-04-01 20:12:20,247 | INFO | SMH | PDF generated successfully at output\SMH_MBB_VaR_Report.pdf
+2026-04-01 20:12:20,586 | INFO | QQQ | PDF generated successfully at output\QQQ_MBB_VaR_Report.pdf
+2026-04-01 20:12:20,941 | INFO | SPY | PDF generated successfully at output\SPY_MBB_VaR_Report.pdf
